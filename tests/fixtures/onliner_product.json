@@ -1,0 +1,14 @@
+{
+  "id": 987654,
+  "name": "Смартфон Apple iPhone 15 128 ГБ",
+  "brand": {"name": "Apple"},
+  "category": {"name": "Смартфоны"},
+  "url": "https://catalog.onliner.by/mobile/apple-iphone15-128",
+  "prices": {
+    "primary": {"amount": "2799.00", "currency": "BYN"},
+    "secondary": null
+  },
+  "old_price": "3199.00",
+  "images": [{"href": "https://img.onliner.by/iphone15.jpg"}],
+  "status": "in_stock"
+}
